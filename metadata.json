@@ -1,0 +1,6 @@
+{
+  "name": "Flat Pack Guy",
+  "description": "Same-day and next-day flat-pack furniture assembly across Dublin & Galway for JYSK, IKEA, Argos, Wayfair and more — tools included, packaging removed, fully insured.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
